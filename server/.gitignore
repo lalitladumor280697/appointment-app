@@ -99,8 +99,6 @@ Thumbs.db
 *.db
 *.sqlite
 *.sqlite3
-database.db
-appointments.db
 
 # Upload directories
 uploads/
